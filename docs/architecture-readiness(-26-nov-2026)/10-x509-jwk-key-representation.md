@@ -267,4 +267,6 @@ The key distinction to retain:
 
 For our project, remote JWKS remains the proposed distribution mechanism because of its key selection and rotation capabilities. Whether those JWKs must additionally contain X.509 certificates is an independent enterprise security requirement that remains to be agreed.
 
+See [12 — JWT public key trust](12-jwt-public-key-trust.md) for when the Resource Server needs to validate the signing certificate chain.
+
 <!-- Export note: original answer prose retained; visual layouts recreated rather than pixel-identical. -->
