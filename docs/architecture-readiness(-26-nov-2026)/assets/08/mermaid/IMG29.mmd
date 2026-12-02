@@ -1,0 +1,6 @@
+flowchart LR
+    c["Client"]
+    g["Gateway<br/>Certificate 1"]
+    r["Java app<br/>Certificate 2"]
+    c -->|HTTPS 1| g
+    g -->|HTTPS 2| r

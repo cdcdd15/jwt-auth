@@ -1,0 +1,9 @@
+flowchart TD
+  subgraph G0["Default JSSE truststore resolution"]
+    N0_0["Explicit javax.net.ssl.trustStore"]
+    N0_1["If not configured: jssecacerts"]
+    N0_2["If not present: cacerts"]
+  end
+  subgraph G1["Override"]
+    N1_0["Custom SSLContext or HTTP client configuration"]
+  end

@@ -1,0 +1,12 @@
+flowchart TD
+  subgraph G0["Resource Server — TLS client"]
+    N0_0["Truststore: trusted CA certificate and public key"]
+  end
+  subgraph G1["JWKS endpoint — TLS server"]
+    N1_0["Keystore: server private key and certificate chain"]
+  end
+  subgraph G2["TLS connection"]
+    N2_0["Server presents certificate chain"]
+    N2_1["Client validates chain, hostname, validity and proof of possession"]
+    N2_2["Encrypted HTTPS using dynamically derived symmetric keys"]
+  end

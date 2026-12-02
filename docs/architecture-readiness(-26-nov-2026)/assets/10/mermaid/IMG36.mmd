@@ -1,0 +1,20 @@
+flowchart TD
+  subgraph G0["A. JWT + static public key"]
+    N0_0["Public key — PEM file"]
+    N0_1["Extract RSA public key"]
+    N0_2["RS256 JWT verification"]
+    N0_3["No JWK. No X.509 certificate required."]
+  end
+  subgraph G1["B. JWT + X.509 certificate"]
+    N1_0["Trusted X.509 signing certificate"]
+    N1_1["Extract RSA public key"]
+    N1_2["RS256 JWT verification"]
+    N1_3["X.509 is used. No JWK required."]
+  end
+  subgraph G2["C. JWT + remote JWKS"]
+    N2_0["JWKS endpoint"]
+    N2_1["Select JWK by kid — May optionally contain X.509 certificate chain"]
+    N2_2["Extract RSA public key"]
+    N2_3["RS256 JWT verification"]
+    N2_4["Our proposed target architecture."]
+  end

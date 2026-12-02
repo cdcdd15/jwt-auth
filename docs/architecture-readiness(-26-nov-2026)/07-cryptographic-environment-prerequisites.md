@@ -6,6 +6,8 @@
 
 ## Answer
 
+See [08 — TLS, mTLS, termination and JWT certificate requirements](08-tls-mtls-termination-and-certificate-requirements.md) for connection-level diagrams and the interactive certificate provisioning matrix.
+
 ### How this proposal fits the November 26 archive
 
 [02 — Architecture assumptions and constraints](02-architecture-assumptions-and-constraints.md) is the starting point for the enterprise proposal. This document adds environment-specific cryptographic readiness. The repository’s [implemented learning application](../../README.md) uses Spring Boot, local JSON login and static PEM key loading in one process. The separate issuer and plain Spring deployment described in the archive are enterprise proposals.
@@ -276,9 +278,9 @@ For each environment, please confirm or provide:
 - Trusted RSA public key or JWKS endpoint URL.
 - Signing key identifier (`kid`) conventions.
 - Public key rotation and retirement procedures.
-- JWT validity period and clock-skew policy.
-- Whether X.509 signing certificates are required by enterprise policy.
-- Separation of PROD and non-PROD signing keys and trust domains.
+- <strong style="color: green;">JWT validity period and clock-skew policy.</strong>
+- <strong style="color: green;">Whether X.509 signing certificates are required by enterprise policy.</strong>
+- <strong style="color: green;">Separation of PROD and non-PROD signing keys and trust domains.</strong>
 
 The JWT signing private key must remain exclusively under the issuer's control.
 

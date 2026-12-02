@@ -1,0 +1,13 @@
+flowchart TD
+  subgraph G0["TLS client"]
+    N0_0["Keystore: own private key and certificate"]
+    N0_1["Truststore: trusted server CA"]
+  end
+  subgraph G1["TLS server"]
+    N1_0["Keystore: own private key and certificate"]
+    N1_1["Truststore: trusted client CA"]
+  end
+  subgraph G2["Mutual authentication"]
+    N2_0["Both parties authenticate the other"]
+    N2_1["Encrypted TLS communication"]
+  end

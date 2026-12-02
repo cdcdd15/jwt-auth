@@ -1,0 +1,8 @@
+flowchart TD
+  subgraph G0["JWKS — JWK signing-key-01"]
+    N0_0["Key metadata: kid, alg, use"]
+    N0_1["RSA public key — n + e"]
+    N0_2["x5c — X.509 certificate chain"]
+    N0_3["Signing certificate — Same RSA public key"]
+    N0_4["Intermediate CA certificate"]
+  end

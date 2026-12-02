@@ -1,0 +1,13 @@
+flowchart TD
+  subgraph G0["Keystore — Who am I?"]
+    N0_0["Own private key"]
+    N0_1["Own X.509 certificate"]
+    N0_2["Certificate chain"]
+    N0_3["server-keystore.p12"]
+  end
+  subgraph G1["Truststore — Whom do I trust?"]
+    N1_0["Trusted root CA certificates"]
+    N1_1["Explicitly trusted intermediate CA certificates"]
+    N1_2["Optional trusted peer certificate"]
+    N1_3["enterprise-truststore.p12"]
+  end

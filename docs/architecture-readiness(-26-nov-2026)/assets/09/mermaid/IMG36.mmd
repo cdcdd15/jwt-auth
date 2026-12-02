@@ -1,0 +1,8 @@
+flowchart TD
+ N0["Header and payload JSON"]
+ N1["Base64URL encode each"]
+ N2["encodedHeader.encodedPayload"]
+ N3["SHA-256 digest"]
+ N4["RSA PKCS#1 v1.5 signature using private key"]
+ N5["Base64URL signature → compact JWT"]
+N0 --> N1 --> N2 --> N3 --> N4 --> N5

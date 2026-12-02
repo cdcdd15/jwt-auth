@@ -1,0 +1,6 @@
+flowchart TD
+    c["External API client"]
+    r["jwt-resource-server<br/>HTTP server + HTTP client"]
+    j["JWKS endpoint"]
+    c -->|Inbound / REST request| r
+    r -->|Outbound / JWKS request| j

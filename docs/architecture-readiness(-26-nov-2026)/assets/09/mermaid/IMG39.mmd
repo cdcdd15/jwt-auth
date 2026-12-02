@@ -1,0 +1,6 @@
+flowchart TD
+ N0["Authentication: X.509 and signatures"]
+ N1["Key agreement: ECDHE"]
+ N2["Key derivation: HKDF"]
+ N3["Authenticated encryption: AES-GCM or ChaCha20-Poly1305"]
+N0 --> N1 --> N2 --> N3

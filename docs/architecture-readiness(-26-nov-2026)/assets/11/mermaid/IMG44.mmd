@@ -1,0 +1,12 @@
+flowchart TD
+  subgraph G0["Identity material"]
+    N0_0["KeyStore → KeyManagerFactory → KeyManager"]
+  end
+  subgraph G1["Trust material"]
+    N1_0["Truststore → TrustManagerFactory → TrustManager"]
+  end
+  subgraph G2["JSSE"]
+    N2_0["SSLContext"]
+    N2_1["Tomcat inbound TLS"]
+    N2_2["HTTP client outbound TLS"]
+  end

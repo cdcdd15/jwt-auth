@@ -1,0 +1,6 @@
+flowchart TD
+ N0["Signed portion: subject/SAN, issuer, validity, public key, extensions"]
+ N1["CA private key signs certificate"]
+ N2["CA public key verifies certificate signature"]
+ N3["DER encoding; optional PEM representation"]
+N0 --> N1 --> N2 --> N3

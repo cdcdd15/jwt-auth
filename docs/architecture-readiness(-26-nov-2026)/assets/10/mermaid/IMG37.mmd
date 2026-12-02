@@ -1,0 +1,13 @@
+flowchart TD
+  subgraph G0["X.509 certificate #1 — TLS identity"]
+    N0_0["Transport-level security"]
+    N0_1["TLS server public key"]
+    N0_2["Used to authenticate the HTTPS endpoint during TLS communication."]
+  end
+  subgraph G1["Independent certificates and key pairs"]
+  end
+  subgraph G2["X.509 certificate #2 — JWT signing identity"]
+    N2_0["Application-level security — optional"]
+    N2_1["JWT signing public key"]
+    N2_2["Used as a trusted source of the RSA public key for JWT signature verification."]
+  end

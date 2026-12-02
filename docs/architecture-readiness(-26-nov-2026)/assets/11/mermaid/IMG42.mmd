@@ -1,0 +1,17 @@
+flowchart TD
+  subgraph G0["External client"]
+    N0_0["Truststore: gateway CA"]
+  end
+  subgraph G1["Gateway / OpenShift Ingress"]
+    N1_0["Inbound HTTPS"]
+    N1_1["Keystore or equivalent secret: server certificate and private key"]
+  end
+  subgraph G2["jwt-resource-server — internal HTTP if approved"]
+    N2_0["JVM truststore: CA certificates for outbound TLS"]
+    N2_1["JWKS cache: RSA public keys for JWT verification"]
+  end
+  subgraph G3["External issuer / JWKS endpoint"]
+    N3_0["Outbound HTTPS"]
+    N3_1["TLS server certificate and private key"]
+    N3_2["Separate JWT signing key pair"]
+  end

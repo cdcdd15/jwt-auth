@@ -1,0 +1,6 @@
+flowchart TD
+ N0["Received JWT"]
+ N1["Original encoded header.payload + decoded signature bytes"]
+ N2["RS256 verification with trusted RSA public key"]
+ N3["Valid → claims validation; invalid → HTTP 401"]
+N0 --> N1 --> N2 --> N3

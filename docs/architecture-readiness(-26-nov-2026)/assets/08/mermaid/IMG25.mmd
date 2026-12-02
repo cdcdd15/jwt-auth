@@ -1,0 +1,9 @@
+flowchart TD
+    c["API Client<br/>Authorization: Bearer JWT"]
+    g["Gateway / Ingress / Load Balancer<br/>TLS termination<br/>TLS certificate + private key"]
+    r["jwt-resource-server<br/>Spring Security + Nimbus JOSE<br/>RS256 signature, claims, authorization"]
+    i["External JWT Issuer / JWKS endpoint<br/>JWT signing private key remains with issuer"]
+    c -->|Inbound HTTPS / TLS / optional mTLS| g
+    g -->|HTTP or new HTTPS / JWT forwarded| r
+    r -->|Outbound HTTPS / TLS / optional mTLS| i
+    i -->|JWKS response / RSA public keys| r

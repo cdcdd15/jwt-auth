@@ -1,0 +1,18 @@
+flowchart TD
+    a["Network / TCP connection"]
+    b["TLS handshake and decryption<br/>Gateway or Tomcat / JSSE<br/>Certificate, private key, truststore"]
+    c["HTTP request / Servlet filter chain (Tomcat)"]
+    d["BearerTokenAuthenticationFilter<br/>Extracts JWT from Authorization header"]
+    e["JwtAuthenticationProvider / JwtDecoder<br/>Nimbus JOSE — RS256 verification and claims validation"]
+    f["SecurityContextHolder<br/>Authenticated identity and authorities"]
+    g["AuthorizationFilter<br/>Access control decision"]
+    h["DispatcherServlet"]
+    i["Controller"]
+    a --> b
+    b --> c
+    c --> d
+    d --> e
+    e --> f
+    f --> g
+    g --> h
+    h --> i

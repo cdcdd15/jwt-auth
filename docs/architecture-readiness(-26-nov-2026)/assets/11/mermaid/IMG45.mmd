@@ -1,0 +1,13 @@
+flowchart TD
+  subgraph G0["Keystore"]
+    N0_0["My identity: private key and certificate"]
+  end
+  subgraph G1["Truststore"]
+    N1_0["Trusted certificates and public keys"]
+  end
+  subgraph G2["JWKS cache"]
+    N2_0["Issuer verification public keys"]
+  end
+  subgraph G3["TLS traffic keys"]
+    N3_0["Dynamically derived symmetric keys"]
+  end

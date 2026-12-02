@@ -1,6 +1,6 @@
 # JWT-auth conversation archive
 
-Six chronological prompt/answer documents, following the approved first export. File 01 and its assets are unchanged. Files 02–06 are reconstructed from the conversation: substantive tables, IDs, examples and diagrams are retained, but wording is condensed in places and diagrams are not pixel-identical. Original interactive citations are not reproduced. Maven versions and trees remain unverified historical proposals. The archive also includes the later environment-prerequisites follow-up (07).
+Six chronological prompt/answer documents, following the approved first export. File 01 and its assets are unchanged. Files 02–06 are reconstructed from the conversation: substantive tables, IDs, examples and diagrams are retained, but wording is condensed in places and diagrams are not pixel-identical. Original interactive citations are not reproduced. Maven versions and trees remain unverified historical proposals. The archive also includes the later environment-prerequisites follow-up (07), the TLS and mTLS guide (08), and the cryptography guides (09–11).
 
 ## Documents
 
@@ -16,6 +16,10 @@ Six chronological prompt/answer documents, following the approved first export. 
 - [05-clarifications-and-revision-requirements](05-clarifications-and-revision-requirements.md)
 - [06-proposed-architecture-documentation-package](06-proposed-architecture-documentation-package.md)
 - [07-cryptographic-environment-prerequisites](07-cryptographic-environment-prerequisites.md)
+- [08 — TLS, mTLS, termination and JWT certificate requirements](08-tls-mtls-termination-and-certificate-requirements.md)
+- [09 — Encryption, encoding and signing](09-encryption-encoding-signing.md)
+- [10 — X.509, JWK and public key representation](10-x509-jwk-key-representation.md)
+- [11 — Keystore and truststore](11-keystore-and-truststore.md)
 
 ## Assets
 

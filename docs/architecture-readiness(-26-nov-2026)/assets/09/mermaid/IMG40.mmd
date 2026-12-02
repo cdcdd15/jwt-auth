@@ -1,0 +1,7 @@
+flowchart TD
+ N0["Issuer: Base64URL + SHA-256 + RSA signing"]
+ N1["Client receives bearer JWT"]
+ N2["TLS encrypts HTTP headers, JWT and body"]
+ N3["Gateway terminates TLS; JWT remains signed"]
+ N4["Spring decodes JWT, verifies signature and validates claims"]
+N0 --> N1 --> N2 --> N3 --> N4

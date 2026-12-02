@@ -1,0 +1,19 @@
+flowchart TD
+    RSA["RSA key pair"]
+    RSA --> PRIV["Private key"]
+    RSA --> PUB["Public key"]
+
+    PRIV --> SIGN["RS256 signing"]
+    SIGN --> JWT["Signed JWT"]
+
+    PUB --> PEM["PEM public key"]
+    PUB --> JWK["JWK"]
+    PUB --> CERT["X.509 certificate"]
+
+    JWK --> JWKS["JWKS"]
+    CERT -. "Optional x5c" .-> JWK
+
+    PEM --> VERIFY["RS256 verification"]
+    CERT --> VERIFY
+    JWKS --> VERIFY
+    JWT --> VERIFY

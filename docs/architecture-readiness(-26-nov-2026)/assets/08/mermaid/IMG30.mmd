@@ -1,0 +1,6 @@
+flowchart LR
+    c["Client"]
+    g["Gateway<br/>No decryption"]
+    r["Java app<br/>Certificate here"]
+    c -->|Single TLS connection| g
+    g -->|Same TLS connection| r

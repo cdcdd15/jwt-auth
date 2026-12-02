@@ -1,0 +1,5 @@
+flowchart TD
+ N0["Encoding: Hello ↔ SGVsbG8= (no key)"]
+ N1["Encryption: Hello ↔ ciphertext (cryptographic key)"]
+ N2["Signing: Hello + signature (private key); verify with public key"]
+N0 --> N1 --> N2

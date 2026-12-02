@@ -1,0 +1,7 @@
+flowchart LR
+    c["Client<br/>Certificate + private key<br/>Truststore / validates server"]
+    s["Server<br/>Certificate + private key<br/>Truststore / validates client"]
+    s -->|Server certificate| c
+    c -->|Client certificate| s
+    c -->|Encrypted traffic| s
+    s -->|Encrypted traffic| c
