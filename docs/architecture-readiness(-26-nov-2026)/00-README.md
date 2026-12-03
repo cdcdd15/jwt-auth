@@ -4,6 +4,8 @@ Six chronological prompt/answer documents, following the approved first export. 
 
 ## Documents
 
+### 27 Nov 2026 (including the 26 Nov baseline)
+
 - [01-stateless-jwt-and-in-memory-storage](01-stateless-jwt-and-in-memory-storage.md)
   - [01-a — P3 responsibilities, issuer contract, and stakeholder readiness](01-a-p3-actor-responsibilities-and-contracts.md)
 - [02-architecture-assumptions-and-constraints](02-architecture-assumptions-and-constraints.md)
@@ -16,11 +18,19 @@ Six chronological prompt/answer documents, following the approved first export. 
 - [05-clarifications-and-revision-requirements](05-clarifications-and-revision-requirements.md)
 - [06-proposed-architecture-documentation-package](06-proposed-architecture-documentation-package.md)
 - [07-cryptographic-environment-prerequisites](07-cryptographic-environment-prerequisites.md)
+
+### 2 Dec 2026
+
 - [08 — TLS, mTLS, termination and JWT certificate requirements](08-tls-mtls-termination-and-certificate-requirements.md)
 - [09 — Encryption, encoding and signing](09-encryption-encoding-signing.md)
 - [10 — X.509, JWK and public key representation](10-x509-jwk-key-representation.md)
 - [11 — Keystore and truststore](11-keystore-and-truststore.md)
 - [12 — JWT Resource Server public key trust and X.509 certificate validation](12-jwt-public-key-trust.md)
+- [13 — JWT Resource Server architectural assumptions and dependencies](13-jwt-rs-architectural-assumptions-dependencies.md)
+
+### 3 Dec 2026
+
+- [14 — JWT trust boundaries between the rich client, gateway, and resource server](14-rich-client-gateway-jwt-trust-boundaries.md)
 
 ## Assets
 
